@@ -1,0 +1,23 @@
+{
+  "name": "vue3_cli_default",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "@vant/area-data": "^2.1.0",
+    "axios": "^1.15.0",
+    "dayjs": "^1.11.20",
+    "vant": "^4.9.24",
+    "vue": "^3.2.8",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^1.6.0",
+    "@vue/compiler-sfc": "^3.2.6",
+    "less": "^4.6.4",
+    "vite": "^2.5.2"
+  }
+}
